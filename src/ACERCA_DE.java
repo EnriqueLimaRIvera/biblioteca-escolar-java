@@ -32,10 +32,8 @@ public class ACERCA_DE extends javax.swing.JFrame {
         jPanel1 = new javax.swing.JPanel();
         jLabel1 = new javax.swing.JLabel();
         jLabel4 = new javax.swing.JLabel();
-        jLabel5 = new javax.swing.JLabel();
         jButton1 = new javax.swing.JButton();
         jLabel3 = new javax.swing.JLabel();
-        jLabel6 = new javax.swing.JLabel();
 
         jLabel2.setText("jLabel2");
 
@@ -48,19 +46,14 @@ public class ACERCA_DE extends javax.swing.JFrame {
         jLabel1.setBackground(new java.awt.Color(204, 102, 0));
         jLabel1.setFont(new java.awt.Font("Segoe UI Black", 3, 36)); // NOI18N
         jLabel1.setForeground(new java.awt.Color(204, 102, 0));
-        jLabel1.setText("Acerca De Los Programadores");
+        jLabel1.setText("Acerca De Los Programador");
         jPanel1.add(jLabel1);
-        jLabel1.setBounds(70, 20, 600, 70);
+        jLabel1.setBounds(120, 10, 530, 70);
 
         jLabel4.setIcon(new javax.swing.ImageIcon(getClass().getResource("/FOTO/KIKI1.png"))); // NOI18N
         jLabel4.setText("jLabel4");
         jPanel1.add(jLabel4);
-        jLabel4.setBounds(30, 100, 310, 340);
-
-        jLabel5.setIcon(new javax.swing.ImageIcon(getClass().getResource("/FOTO/cris1.png"))); // NOI18N
-        jLabel5.setText("jLabel5");
-        jPanel1.add(jLabel5);
-        jLabel5.setBounds(390, 100, 310, 340);
+        jLabel4.setBounds(220, 80, 310, 340);
 
         jButton1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/IMAGENES/atras.png"))); // NOI18N
         jButton1.setBorderPainted(false);
@@ -71,21 +64,14 @@ public class ACERCA_DE extends javax.swing.JFrame {
             }
         });
         jPanel1.add(jButton1);
-        jButton1.setBounds(330, 450, 70, 60);
+        jButton1.setBounds(410, 440, 70, 60);
 
         jLabel3.setBackground(new java.awt.Color(255, 255, 255));
         jLabel3.setFont(new java.awt.Font("Segoe UI", 3, 18)); // NOI18N
         jLabel3.setForeground(new java.awt.Color(255, 255, 255));
         jLabel3.setText("Enrique Lima Rivera");
         jPanel1.add(jLabel3);
-        jLabel3.setBounds(90, 450, 180, 25);
-
-        jLabel6.setBackground(new java.awt.Color(255, 255, 255));
-        jLabel6.setFont(new java.awt.Font("Segoe UI", 3, 18)); // NOI18N
-        jLabel6.setForeground(new java.awt.Color(255, 255, 255));
-        jLabel6.setText("Crisrian Rios Barrios");
-        jPanel1.add(jLabel6);
-        jLabel6.setBounds(460, 450, 190, 25);
+        jLabel3.setBounds(280, 440, 180, 25);
 
         getContentPane().add(jPanel1);
         jPanel1.setBounds(0, 0, 740, 540);
@@ -141,8 +127,6 @@ public class ACERCA_DE extends javax.swing.JFrame {
     private javax.swing.JLabel jLabel2;
     private javax.swing.JLabel jLabel3;
     private javax.swing.JLabel jLabel4;
-    private javax.swing.JLabel jLabel5;
-    private javax.swing.JLabel jLabel6;
     private javax.swing.JPanel jPanel1;
     // End of variables declaration//GEN-END:variables
 }

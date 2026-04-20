@@ -1,0 +1,5 @@
+build/
+dist/*.jar
+nbproject/private/
+*.class
+config.properties
